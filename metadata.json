@@ -1,0 +1,7 @@
+{
+  "name": "Mosquito Hunter – Hand Tracking Game",
+  "description": "A browser-based game where you hunt mosquitoes using hand tracking. Includes real-time camera processing, custom spray effects, and a persistent leaderboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
