@@ -12,12 +12,12 @@ const INITIAL_MIN_MOSQUITOES = 25;
 const ABSOLUTE_MAX_MOSQUITOES = 100;
 
 const MOSQUITO_VARIATIONS = [
-  "assets/mosquito_1.png",
-  "assets/mosquito_2.png",
+  "/mosquito_1.png",
+  "/mosquito_2.png",
 ];
 
-const SPLAT_IMG = "assets/splat.png";
-const SPRAY_IMG = "assets/spray.png";
+const SPLAT_IMG = "/splat.png";
+const SPRAY_IMG = "/spray.png";
 
 const GameScreen: React.FC<Props> = ({ onEnd }) => {
   const videoRef = useRef<HTMLVideoElement>(null);
